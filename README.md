@@ -142,8 +142,10 @@ plt.show()
 
 ### Output:
 
-Screenshot 2026-11-30 141211.png
-Screenshot 2026-11-30 141142.png
+<img width="655" height="491" alt="Screenshot 2026-11-30 141142" src="https://github.com/user-attachments/assets/62eb4e75-9751-457a-be52-b0647b32f06f" />
+
+<img width="533" height="107" alt="Screenshot 2026-11-30 141211" src="https://github.com/user-attachments/assets/47d5ee7f-beaa-43ee-8a0b-3c0fba9a41dd" />
+
 
 ### Result:
 Thus the Link Analysis using HITS Algorithm using Python was implemented successfully.
