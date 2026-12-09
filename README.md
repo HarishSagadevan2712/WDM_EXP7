@@ -1,8 +1,8 @@
 ## EX7 Implementation of Link Analysis using HITS Algorithm
 
-### NAME: NIKSHITHA G
-### REG NO: 212223110031
-### DATE: 30.11.2026
+### NAME: HARISH S
+### REG NO: 21222110022
+
 
 ### AIM: 
 To implement Link Analysis using HITS Algorithm in Python.
